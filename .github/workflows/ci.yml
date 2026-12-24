@@ -6,9 +6,18 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
+# 같은 브랜치에 새 커밋이 오면 앞선 실행을 멈춘다
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   lint-and-test:
-    runs-on: ubuntu-latest
+    # ubuntu-latest 는 26.04 로 바뀌면서 Python 3.9 를 제공하지 않는다
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
