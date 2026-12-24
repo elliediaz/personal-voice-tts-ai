@@ -29,7 +29,7 @@ pip install personal-voice-tts-ai
 
 ```bash
 # 저장소 클론
-git clone https://github.com/yourusername/personal-voice-tts-ai.git
+git clone https://github.com/elliediaz/personal-voice-tts-ai.git
 cd personal-voice-tts-ai
 
 # 가상환경 생성 (권장)
@@ -198,4 +198,4 @@ pip install personal-voice-tts-ai[ai]  # 기본적으로 CPU 버전
 설치가 완료되면:
 - [빠른 시작 가이드](quickstart.md)를 참조하세요
 - [사용 예제](../examples/)를 확인하세요
-- [API 문서](api.md)를 읽어보세요
+- [웹 서비스 실행](../README.md#7-웹-서비스-실행)을 읽어보세요

@@ -239,7 +239,6 @@ python -m gui.app
 
 ## 다음 단계
 
-- [상세 사용법](usage.md)
-- [API 문서](api.md)
-- [설정 가이드](configuration.md)
+- [상세 사용법](../README.md#고급-사용법)
+- [설정 가이드](../README.md#설정)
 - [예제 모음](../examples/)

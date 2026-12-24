@@ -1,6 +1,6 @@
 # Personal Voice TTS AI
 
-음성 콜라주 및 합성 기반의 고급 TTS 시스템
+> 음성 콜라주 합성 + TTS 통합 시스템 — 소스 오디오의 유사 구간 검출(MFCC/Wav2Vec2/HuBERT)과 합성, CLI·GUI·웹 API 제공
 
 ## 프로젝트 개요
 
@@ -63,7 +63,7 @@
 
 ```bash
 # 저장소 클론
-git clone https://github.com/yourusername/personal-voice-tts-ai.git
+git clone https://github.com/elliediaz/personal-voice-tts-ai.git
 cd personal-voice-tts-ai
 
 # 가상환경 생성 (권장)
