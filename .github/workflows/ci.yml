@@ -18,6 +18,7 @@ jobs:
   lint-and-test:
     # ubuntu-latest 는 26.04 로 바뀌면서 Python 3.9 를 제공하지 않는다
     runs-on: ubuntu-24.04
+    timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
